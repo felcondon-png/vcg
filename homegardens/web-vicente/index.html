@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Home Gardens: melón, sandía y espárrago para supermercados</title>
+<meta name="description" content="Melón, sandía y espárrago de temporada para supermercados. Somos de Til Til. Si compras o produces, escríbenos.">
+<meta name="theme-color" content="#DDEFFB">
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:Gabarito;src:url(fuentes/gabarito.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Figtree;src:url(fuentes/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{--cielo:#DDEFFB;--pulpa:#E6F2A2;--hoja:#0E7A3B;--tinta:#113B26;--sandia:#EE3E4D;--m:clamp(1.25rem,5vw,5rem);color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 1.125rem/1.55 Figtree,system-ui,sans-serif;color:var(--tinta);background:#fff;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,.sticker strong,.num{font-family:Gabarito,system-ui,sans-serif;line-height:1;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(2.6rem,min(5.2vw,11vh),6.25rem);font-weight:800}
+h2{font-size:clamp(2.25rem,5.4vw,5rem);font-weight:800}
+h3{font-size:clamp(1.9rem,3vw,2.75rem);font-weight:700}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px;box-shadow:0 0 0 7px #fff}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.salto{position:absolute;left:1rem;top:-5rem;background:#fff;padding:.75rem 1rem;z-index:20;font-weight:700}
+.salto:focus{top:1rem}
+.titulo{padding:0 var(--m);text-align:center}
+.botones{display:flex;flex-wrap:wrap;gap:.75rem}
+.boton{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:3.25rem;padding:.6rem 1.6rem;border:2px solid var(--hoja);border-radius:99px;background:var(--hoja);color:#fff;font-weight:700;text-decoration:none;line-height:1.25}
+.boton:hover{background:var(--tinta);border-color:var(--tinta)}
+.boton.blanco{background:#fff;color:var(--hoja)}
+.boton.blanco:hover{background:var(--pulpa);color:var(--tinta)}
+
+.menu{position:absolute;inset:0 0 auto;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem var(--m)}
+.logo img{width:clamp(96px,9vw,132px)}
+nav{display:flex;gap:clamp(1rem,2.4vw,2.5rem);flex-wrap:wrap}
+nav a{font-weight:600;text-decoration:none;padding:.6rem 0;border-bottom:3px solid transparent}
+nav a:hover{border-color:var(--hoja)}
+.abre{display:none;font:700 1rem Figtree,sans-serif;color:var(--tinta);background:#fff;border:2px solid var(--hoja);border-radius:99px;min-height:2.9rem;padding:0 1.3rem;cursor:pointer}
+
+
+.sticker{position:absolute;width:12em;aspect-ratio:10/7;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:clamp(.8rem,1.35vw,1.4rem);line-height:1.1;border:.45em solid #fff;transform:rotate(-9deg);box-shadow:0 .25em .7em rgb(17 59 38/.28);z-index:3}
+.sticker::before{content:"";position:absolute;inset:.35em;border-radius:50%;border:.14em solid currentColor;opacity:.75}
+.sticker strong{font-size:1.85em;font-weight:800;max-width:5.5em;line-height:.95}
+.sticker span{font-weight:700;margin-top:.3em;font-size:max(.85em,13px)}
+.sticker.melon{background:var(--hoja);color:#fff}
+.sticker.sandia{background:#C91F33;color:#fff;transform:rotate(8deg)}
+.sticker.esparrago{background:var(--pulpa);color:var(--tinta);transform:rotate(-6deg)}
+
+.cadenas{text-align:center;padding:clamp(3rem,7vw,6rem) var(--m)}
+.cadenas h2{font-size:clamp(1.6rem,3vw,2.6rem);font-weight:700}
+.cadenas ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2.5rem clamp(2.5rem,8vw,9rem);margin-top:clamp(2rem,4vw,3.5rem)}
+.cadenas img{height:auto}
+.wm img{width:clamp(220px,23vw,350px)}
+.cs img{width:clamp(150px,15vw,232px)}
+.sm img{width:clamp(180px,18vw,276px)}
+
+
+#productos .titulo{margin-bottom:clamp(2rem,4vw,3.5rem)}
+.franja{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:2rem;padding:clamp(3rem,6vw,6rem) var(--m);position:relative;overflow:hidden}
+.franja .foto{position:relative;justify-self:center;width:100%}
+.franja .foto img{width:100%}
+.franja p{font-size:clamp(1.5rem,2.2vw,2.1rem);font-weight:700;line-height:1.3;max-width:17em;margin-top:1.25rem}
+.f-melon{background:var(--pulpa);min-height:min(92vh,56rem)}
+.f-melon .foto{max-width:42rem}
+.f-melon .foto img{filter:saturate(1.15) brightness(1.04) drop-shadow(0 2rem 1.6rem rgb(64 84 10/.3))}
+.f-melon h3{font-size:clamp(3.5rem,9vw,9rem);font-weight:800}
+.f-melon .sticker{right:0;bottom:8%;font-size:clamp(.9rem,1.6vw,1.6rem)}
+.f-sandia{background:var(--sandia);color:#fff}
+.f-sandia h3,.f-esparrago h3{font-size:clamp(3rem,6.5vw,6.5rem);font-weight:800}
+.f-sandia .foto{max-width:46rem}
+.f-sandia .foto img{filter:drop-shadow(0 1.6rem 1.2rem rgb(70 0 10/.35))}
+.f-sandia .sticker{right:-2%;bottom:-20%;font-size:clamp(.8rem,1.15vw,1.2rem);border-color:#fff}
+
+.temporada{padding:clamp(4rem,9vw,8rem) var(--m);text-align:center}
+.temporada .titulo{padding:0}
+table{width:100%;max-width:70rem;margin:clamp(2rem,4vw,3.5rem) auto 1.25rem;border-collapse:collapse;table-layout:fixed}
+thead th:first-child{width:clamp(5.6rem,16vw,12rem)}
+th{font:700 clamp(.9rem,1.7vw,1.4rem) Gabarito,sans-serif;padding:.6rem 0}
+tbody th{text-align:left}
+abbr{text-decoration:none}
+td{padding:.55rem 0;height:clamp(3.4rem,6vw,5.2rem);background:linear-gradient(var(--cielo),var(--cielo)) 50% 50%/100% 4px no-repeat}
+td i{display:block;height:100%;background:var(--c)}
+td.ini i{border-radius:99px 0 0 99px;margin-left:3px}
+td.fin i{border-radius:0 99px 99px 0;margin-right:3px}
+tr.esparrago{--c:var(--hoja)}tr.melon{--c:#C5DB2C}tr.sandia{--c:var(--sandia)}
+@media (forced-colors:active){td i{background:CanvasText}}
+
+.recorrido{background:var(--cielo);padding:clamp(4rem,9vw,8rem) 0}
+.recorrido ol{list-style:none;margin-top:clamp(2.5rem,6vw,5rem);display:flex;flex-direction:column;gap:clamp(4.5rem,10vw,9rem)}
+.recorrido li{display:grid;grid-template-columns:repeat(12,1fr);column-gap:clamp(1rem,2.5vw,2.5rem);row-gap:1.5rem;align-items:center}
+.recorrido figure img{width:100%;height:100%;object-fit:cover}
+.num{display:grid;place-items:center;width:4.25rem;height:4.25rem;border-radius:50%;background:var(--hoja);color:#fff;font-size:2.25rem;font-weight:800;margin-bottom:1.25rem}
+.texto h3{font-size:clamp(2.25rem,4.4vw,4.25rem);font-weight:800}
+.texto p{margin-top:.8rem;font-size:clamp(1.15rem,1.6vw,1.5rem);max-width:24em}
+.p2 .texto{grid-column:2/6}
+.p2 .etiquetado{grid-column:7/12;position:relative}
+.etiquetado img{width:100%;filter:saturate(1.2) brightness(1.04) drop-shadow(0 1.5rem 1.4rem rgb(17 59 38/.25))}
+.etiquetado .sticker{left:17%;top:54%;font-size:clamp(.9rem,1.7vw,1.75rem)}
+.p4 .a{grid-column:1/-1;height:clamp(17rem,50vw,56rem)}
+.p4 .a img{object-position:50% 68%}
+.p4 .texto{grid-column:2/6}
+.p4 .b{grid-column:6/13;height:clamp(16rem,30vw,34rem)}
+.p4 .b img{object-position:55% 58%}
+
+.azucar{background:var(--pulpa);text-align:center;padding:clamp(5rem,13vw,13rem) var(--m)}
+.azucar h2{font-size:clamp(3.5rem,12vw,12.5rem);line-height:.92;max-width:8.2em;margin:0 auto}
+.azucar p{max-width:30em;margin:2rem auto 0;font-size:clamp(1.2rem,1.8vw,1.6rem);font-weight:600}
+
+.jueves{display:flex;flex-direction:column;align-items:center;text-align:center;gap:1.5rem;padding:clamp(4rem,9vw,8rem) var(--m)}
+.jueves p{max-width:30em;font-size:clamp(1.15rem,1.6vw,1.45rem)}
+
+.productores{display:grid;grid-template-columns:1.15fr 1fr;background:var(--cielo)}
+.productores figure{position:relative;min-height:36rem}
+.productores figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 60%}
+.productores>div{align-self:center;display:flex;flex-direction:column;align-items:flex-start;gap:1.5rem;padding:clamp(3rem,6vw,6rem) var(--m)}
+.productores h2{font-size:clamp(2.25rem,4.4vw,4.25rem)}
+
+.contacto{padding:clamp(4rem,9vw,8rem) var(--m) 3rem;text-align:center}
+.datos{list-style:none;display:flex;flex-direction:column;gap:.4rem;margin:2rem 0 3.5rem;font:700 clamp(1.5rem,3.8vw,3.2rem)/1.25 Gabarito,sans-serif}
+.datos li:last-child{font-size:max(1.2rem,.55em);margin-top:.5rem}
+.datos a{text-decoration:none;display:inline-block;padding:.15rem 0;overflow-wrap:anywhere}
+.datos a:hover{text-decoration:underline;text-decoration-color:var(--hoja)}
+.publicos{display:grid;grid-template-columns:1fr 1fr;max-width:70rem;margin:0 auto}
+.publicos>div{padding:1rem}
+.publicos h3{margin-bottom:1.25rem;font-size:clamp(1.5rem,2.2vw,2rem)}
+.publicos .botones{justify-content:center}
+.privacidad{margin-top:2.5rem;font-size:1rem}
+
+footer{background:var(--cielo);text-align:center;padding:3rem var(--m);font-size:1rem;display:flex;flex-direction:column;align-items:center;gap:.6rem}
+footer img{width:110px;margin-bottom:.5rem}
+footer a{display:inline-block;padding:.15rem 0}
+.maqueta{margin-top:1.25rem;font-size:.9375rem;font-weight:600;background:#fff;padding:.5rem 1rem}
+
+@media (max-width:900px){
+.js .abre{display:block}
+.js nav{display:none;position:absolute;top:100%;left:var(--m);right:var(--m);background:#fff;border:2px solid var(--hoja);border-radius:1rem;padding:.5rem 1.25rem;flex-direction:column;gap:0}
+.js nav.abierto{display:flex}
+nav a{padding:.8rem 0}
+html:not(.js) .menu{flex-wrap:wrap}
+}
+@media (max-width:800px){
+.franja{grid-template-columns:1fr;text-align:center}
+.franja p{margin-inline:auto}
+.f-sandia .foto{order:-1;margin-bottom:2rem}
+.f-melon .sticker{bottom:0}
+.recorrido li{display:flex;flex-direction:column;align-items:stretch}
+.texto{padding:0 var(--m)!important}
+.p2 .etiquetado{width:80%;align-self:center}
+.p4 .a{height:66vw}.p4 .a img{object-position:35% 70%}
+.p4 .b{height:64vw}
+.productores{grid-template-columns:1fr}
+.productores figure{min-height:75vw}
+.publicos{grid-template-columns:1fr;gap:1.5rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+@media (max-width:560px){.cadenas ul{flex-direction:column}}
+
+.portada{background:var(--cielo);height:100vh;height:100svh;min-height:38rem;display:flex;flex-direction:column;padding-top:clamp(5.75rem,13vh,9rem)}
+.portada-texto{display:flex;flex-direction:column;align-items:center;text-align:center;gap:clamp(.8rem,2vh,1.6rem);padding:0 var(--m)}
+.portada-texto p{max-width:44em;font-size:clamp(1.0625rem,1.3vw,1.3rem)}
+.portada-texto .botones{justify-content:center}
+.portada-foto{flex:1;min-height:0;container-type:size;display:flex;align-items:center;justify-content:center;padding:1.5vh 0 3vh}
+.tajada{position:relative;width:min(94vw,215cqh)}
+.tajada>img{width:100%;filter:drop-shadow(0 1.2rem 1.4rem rgb(17 59 38/.14))}
+.tajada .sticker{right:9%;bottom:-2%;font-size:clamp(.8rem,1.2vw,1.45rem)}
+
+.sala{display:grid;grid-template-columns:repeat(12,1fr);row-gap:clamp(.75rem,1.5vw,1.5rem);padding-bottom:clamp(4rem,9vw,8rem)}
+.sala img{width:100%}
+
+.f-esparrago{background:#fff;padding-block:clamp(2rem,4vw,4rem);padding-right:var(--m)}
+.f-esparrago .dicho{align-self:center}
+.f-esparrago .foto{justify-self:end;max-width:44rem}
+.f-esparrago .sticker{left:0;top:8%}
+
+.p3 .a{grid-column:1/8}
+.p3 .texto{grid-column:8/13;padding-right:var(--m)}
+
+.semana{display:grid;grid-template-columns:1fr 1fr 1fr 1.4fr 1fr;gap:clamp(.6rem,1.6vw,1.2rem);width:min(100%,40rem);align-items:center;margin-bottom:.5rem;font:700 clamp(1rem,2.2vw,1.6rem) Gabarito,sans-serif}
+.semana span{aspect-ratio:1;display:grid;place-items:center;border-radius:50%;background:var(--cielo)}
+.semana .hoy{background:var(--sandia);color:#fff;font-size:max(1.5rem,1.4em);transform:rotate(-8deg)}
+.publicos .botones{flex-direction:column;align-items:center}
+.publicos .boton{width:min(100%,19rem)}
+
+@media (max-width:800px){
+.portada{height:auto;min-height:100svh;padding-top:5.75rem}
+.portada-texto .botones{flex-direction:column;width:100%;max-width:24rem;gap:.55rem}
+.portada-foto{container-type:normal;min-height:16rem;padding:1rem 0 2.5rem}
+.tajada{width:100%;padding:0 2%}
+.tajada .sticker{right:6%;bottom:-2.2rem;font-size:.72rem}
+.f-esparrago{padding:3rem var(--m) 1rem}
+.f-esparrago .foto{width:100%;justify-self:center}
+.f-esparrago .sticker{left:-3%;top:-4%;font-size:.75rem}
+.p3 .a{height:70vw}
+}
+@media (max-width:900px){html:not(.js) .portada{padding-top:13rem}}
+
+.sala{column-gap:clamp(.75rem,1.5vw,1.5rem)}
+.amplia{grid-column:1/-1}
+.verdes{grid-column:1/8}
+.melones{grid-column:8/13}
+.verdes,.melones{height:clamp(200px,21vw,400px)}
+.sala .verdes img,.sala .melones img{width:100%;height:100%;object-fit:cover}
+.sala .verdes img{object-position:40% 62%}
+.f-esparrago{padding-right:0}
+.p1 .a{grid-column:2/7;grid-row:1}
+.p1 .texto{grid-column:8/12;grid-row:1}
+.p5 .texto{grid-column:1/5;padding-left:var(--m)}
+.p5 .a{grid-column:5/13;height:clamp(20rem,40vw,44rem)}
+@media (min-width:801px){.p3 .a{height:clamp(22rem,42vw,46rem)}}
+@media (min-width:901px){.portada{padding-top:clamp(8rem,18vh,11rem)}}
+@media (max-width:800px){
+.verdes,.melones{grid-column:1/-1;height:62vw}
+.melones{height:46vw}
+.p1 .a{width:88%;align-self:center}
+.p3 .texto,.p4 .texto,.p1 .texto,.p5 .texto{order:-1}
+.p5 .a{height:66vw}
+.p5 .texto{padding-left:var(--m)}
+.tajada .sticker{font-size:.82rem;width:12.6em;bottom:-2.8rem}
+.tajada .sticker strong{font-size:1.6em}
+.tajada .sticker span{font-size:11.5px}
+.f-esparrago{padding-right:0;padding-left:0}
+.f-esparrago .foto{width:100%;max-width:none;justify-self:end}
+.f-esparrago .sticker{left:4%}
+}
+.verdes{grid-column:1/9}
+.melones{grid-column:9/13}
+.verdes,.melones{height:clamp(190px,15vw,285px)}
+.p5 .a{height:auto;aspect-ratio:1260/570}
+@media (max-width:800px){
+.verdes,.melones{grid-column:1/-1;height:62vw}
+.melones{height:46vw}
+.p5 .a{height:auto}
+.f-esparrago .dicho{padding-inline:20px}
+.tajada .sticker{width:192px;font-size:.82rem}
+.tajada .sticker span{font-size:13px}
+}
+</style>
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+<header class="menu">
+<a class="logo" href="#inicio"><img src="img/logo-hg-verde.svg" width="3395" height="2255" alt="Home Gardens, inicio"></a>
+<button type="button" class="abre" aria-expanded="false" aria-controls="nav">Menú</button>
+<nav id="nav" aria-label="Principal"><a href="#productos">Productos</a><a href="#temporada">Temporada</a><a href="#recorrido">El recorrido</a><a href="#productores">Productores</a><a href="#contacto">Contacto</a></nav>
+</header>
+<main id="contenido" tabindex="-1">
+
+<section id="inicio" class="portada">
+<div class="portada-texto">
+<h1>Melón dulce, del campo a tu góndola</h1>
+<p>Somos de Til Til. Cosechamos nuestros melones, trabajamos con otros productores y sumamos sandía y espárrago en temporada.</p>
+<div class="botones"><a class="boton" href="https://wa.me/56998652284?text=Hola%2C%20compro%20para%20una%20cadena.%20%C2%BFMe%20mandan%20la%20fruta%20disponible%20para%20la%20pr%C3%B3xima%20semana%3F">Pedir la oferta de la semana</a><a class="boton blanco" href="https://wa.me/56998652284?text=Hola%2C%20soy%20productor%20y%20quiero%20venderles%20mi%20fruta.%20Tengo%3A%20">Quiero venderles mi cosecha</a></div>
+</div>
+<div class="portada-foto">
+<div class="tajada">
+<img src="img/melon-cielo-900.webp" srcset="img/melon-cielo-900.webp 900w, img/melon-cielo-1800.webp 1800w" sizes="(max-width: 700px) 110vw, 75vw" width="1800" height="792" alt="Tajada de melón contra el cielo celeste" fetchpriority="high">
+<p class="sticker melon"><strong>Melón tuna</strong><span>diciembre a marzo</span></p>
+</div>
+</div>
+</section>
+
+<section class="cadenas" aria-labelledby="t-cadenas">
+<h2 id="t-cadenas">Fruta fresca para cadenas de supermercados</h2>
+<ul>
+<li class="wm"><img src="img/logo-walmart.svg" width="1000" height="190" alt="Walmart"></li>
+<li class="cs"><img src="img/logo-cencosud.svg" width="200" height="105" alt="Cencosud"></li>
+<li class="sm"><img src="img/logo-smu.png" width="576" height="156" alt="SMU"></li>
+</ul>
+</section>
+
+<section class="sala" aria-labelledby="t-sala">
+<h2 id="t-sala" class="vh">La fruta en la sala de supermercado</h2>
+<figure class="amplia"><img src="img/sala-amplia-900.webp" srcset="img/sala-amplia-900.webp 900w, img/sala-amplia-1800.webp 1700w" sizes="100vw" width="1700" height="656" alt="Sala de frutas de un supermercado, con techo de focos, piso despejado y mesones llenos" loading="lazy" decoding="async"></figure>
+<figure class="verdes"><img src="img/sala-verduras-900.webp" srcset="img/sala-verduras-900.webp 900w, img/sala-verduras-1800.webp 1680w" sizes="(max-width: 800px) 100vw, 58vw" width="1680" height="900" alt="Góndola de hojas verdes frescas en canastos" loading="lazy" decoding="async"></figure>
+<figure class="melones"><img src="img/sala-melones-900.webp" srcset="img/sala-melones-900.webp 712w" sizes="(max-width: 800px) 100vw, 33vw" width="712" height="328" alt="Ruma de melones claros en un mesón" loading="lazy" decoding="async"></figure>
+</section>
+
+<section id="productos" aria-labelledby="t-productos">
+<h2 id="t-productos" class="titulo">Lo que viene en la caja</h2>
+<article class="franja f-melon">
+<div class="foto"><img src="img/melon-entero-900.webp" srcset="img/melon-entero-900.webp 900w, img/melon-entero-1800.webp 980w" sizes="(max-width: 800px) 85vw, 48vw" width="980" height="990" alt="Melón tuna entero, de cáscara clara" loading="lazy" decoding="async"><p class="sticker melon"><strong>Melón tuna</strong><span>diciembre a marzo</span></p></div>
+<div class="dicho"><h3>Melón tuna</h3><p>Nuestra especialidad. Cosechamos los propios y los queremos con su azúcar.</p></div>
+</article>
+<article class="franja f-sandia">
+<div class="dicho"><h3>Sandía</h3><p>La compañera del melón en los meses de calor.</p></div>
+<div class="foto"><img src="img/sandia-entera-900.webp" srcset="img/sandia-entera-900.webp 900w, img/sandia-entera-1800.webp 1597w" sizes="(max-width: 800px) 92vw, 52vw" width="1597" height="870" alt="Sandía entera de cáscara verde rayada" loading="lazy" decoding="async"><p class="sticker sandia"><strong>Sandía</strong><span>diciembre a marzo</span></p></div>
+</article>
+<article class="franja f-esparrago">
+<div class="dicho"><h3>Espárrago</h3><p>Abre la temporada en septiembre.</p></div>
+<div class="foto"><img src="img/esparrago-900.webp" srcset="img/esparrago-900.webp 900w, img/esparrago-1800.webp 1360w" sizes="(max-width: 800px) 90vw, 48vw" width="1360" height="1084" alt="Atado de espárragos verdes" loading="lazy" decoding="async"><p class="sticker esparrago"><strong>Espárrago</strong><span>desde septiembre</span></p></div>
+</article>
+</section>
+
+<section id="temporada" class="temporada" aria-labelledby="t-temporada">
+<h2 id="t-temporada" class="titulo">La temporada parte en septiembre</h2>
+<table aria-describedby="nota-temp">
+<caption class="vh">Meses en que hay cada fruta, de septiembre a marzo</caption>
+<thead><tr><th scope="col"><span class="vh">Fruta</span></th><th scope="col"><abbr title="Septiembre">Sep</abbr></th><th scope="col"><abbr title="Octubre">Oct</abbr></th><th scope="col"><abbr title="Noviembre">Nov</abbr></th><th scope="col"><abbr title="Diciembre">Dic</abbr></th><th scope="col"><abbr title="Enero">Ene</abbr></th><th scope="col"><abbr title="Febrero">Feb</abbr></th><th scope="col"><abbr title="Marzo">Mar</abbr></th></tr></thead>
+<tbody><tr class="esparrago"><th scope="row">Espárrago</th><td class="on ini"><i></i><span class="vh">Disponible</span></td><td class="on"><i></i><span class="vh">Disponible</span></td><td class="on"><i></i><span class="vh">Disponible</span></td><td class="on fin"><i></i><span class="vh">Disponible</span></td><td><span class="vh">No disponible</span></td><td><span class="vh">No disponible</span></td><td><span class="vh">No disponible</span></td></tr><tr class="melon"><th scope="row">Melón</th><td><span class="vh">No disponible</span></td><td><span class="vh">No disponible</span></td><td><span class="vh">No disponible</span></td><td class="on ini"><i></i><span class="vh">Disponible</span></td><td class="on"><i></i><span class="vh">Disponible</span></td><td class="on"><i></i><span class="vh">Disponible</span></td><td class="on fin"><i></i><span class="vh">Disponible</span></td></tr><tr class="sandia"><th scope="row">Sandía</th><td><span class="vh">No disponible</span></td><td><span class="vh">No disponible</span></td><td><span class="vh">No disponible</span></td><td class="on ini"><i></i><span class="vh">Disponible</span></td><td class="on"><i></i><span class="vh">Disponible</span></td><td class="on"><i></i><span class="vh">Disponible</span></td><td class="on fin"><i></i><span class="vh">Disponible</span></td></tr></tbody>
+</table>
+<p id="nota-temp">Fechas aproximadas. Cambian con cada cosecha.</p>
+</section>
+
+<section id="recorrido" class="recorrido" aria-labelledby="t-recorrido">
+<h2 id="t-recorrido" class="titulo">Del campo a la góndola</h2>
+<ol>
+<li class="p1">
+<div class="texto"><span class="num" aria-hidden="true">1</span><h3>Se cosecha</h3><p>Cortamos nuestros melones en el campo.</p></div>
+<figure class="a"><img src="img/melon-cosecha-900.webp" srcset="img/melon-cosecha-900.webp 900w, img/melon-cosecha-1800.webp 1600w" sizes="(max-width: 800px) 100vw, 40vw" width="1600" height="2000" alt="Una mano sostiene dos melones recién cortados en un melonar" loading="lazy" decoding="async"></figure>
+</li>
+<li class="p2">
+<div class="texto"><span class="num" aria-hidden="true">2</span><h3>Se etiqueta</h3><p>Cada fruta lleva su etiqueta, grande y a color.</p></div>
+<div class="etiquetado"><img src="img/melon-entero-900.webp" srcset="img/melon-entero-900.webp 900w, img/melon-entero-1800.webp 980w" sizes="(max-width: 800px) 75vw, 36vw" width="980" height="990" alt="Melón con etiqueta a color" loading="lazy" decoding="async"><p class="sticker melon"><strong>Melón tuna</strong><span>Home Gardens</span></p></div>
+</li>
+<li class="p3">
+<figure class="a"><img src="img/cajas-sandia-900.webp" srcset="img/cajas-sandia-900.webp 900w, img/cajas-sandia-1800.webp 1800w" sizes="(max-width: 800px) 100vw, 58vw" width="1800" height="1406" alt="Cajas plásticas llenas de sandías" loading="lazy" decoding="async"></figure>
+<div class="texto"><span class="num" aria-hidden="true">3</span><h3>Va en caja</h3><p>La fruta viaja en cajas retornables, sobre pallet.</p></div>
+</li>
+<li class="p4">
+<figure class="a"><img src="img/camion-blanco-900.webp" srcset="img/camion-blanco-900.webp 900w, img/camion-blanco-1800.webp 1800w" sizes="(max-width: 800px) 140vw, 100vw" width="1800" height="1050" alt="Camión blanco con carro refrigerado bajo cielo despejado" loading="lazy" decoding="async"></figure>
+<div class="texto"><span class="num" aria-hidden="true">4</span><h3>Sube al camión</h3><p>Trabajamos con hora agendada, sello numerado y papeles listos.</p></div>
+<figure class="b"><img src="img/camion-campo-900.webp" srcset="img/camion-campo-900.webp 900w, img/camion-campo-1800.webp 1500w" sizes="(max-width: 800px) 100vw, 50vw" width="1500" height="1000" alt="Camión en una carretera entre campos, visto desde el aire" loading="lazy" decoding="async"></figure>
+</li>
+<li class="p5">
+<div class="texto"><span class="num" aria-hidden="true">5</span><h3>Se recibe</h3><p>En el centro de distribución, la cadena revisa la calidad. La orden y la recepción quedan registradas.</p></div>
+<figure class="a"><img src="img/andenes-900.webp" srcset="img/andenes-900.webp 900w, img/andenes-1800.webp 1260w" sizes="(max-width: 800px) 100vw, 62vw" width="1260" height="570" alt="Carro de camión estacionado en un andén de un centro de distribución" loading="lazy" decoding="async"></figure>
+</li>
+</ol>
+</section>
+
+<section class="azucar" aria-labelledby="t-azucar">
+<h2 id="t-azucar">Si le falta azúcar, no sale</h2>
+<p>En la primera cosecha preferimos entregar menos antes que mandar melón sin dulzor.</p>
+</section>
+
+<section class="jueves" aria-labelledby="t-jueves">
+<div class="semana" aria-hidden="true"><span>lun</span><span>mar</span><span>mié</span><span class="hoy">jue</span><span>vie</span></div>
+<h2 id="t-jueves">Los jueves sabes qué viene</h2>
+<p>Te mandamos la fruta disponible y confirmamos la entrega de la semana siguiente.</p>
+<a class="boton" href="https://wa.me/56998652284?text=Hola%2C%20compro%20para%20una%20cadena.%20%C2%BFMe%20mandan%20la%20fruta%20disponible%20para%20la%20pr%C3%B3xima%20semana%3F">Pedir la oferta</a>
+</section>
+
+<section id="productores" class="productores" aria-labelledby="t-productores">
+<figure><img src="img/sandia-900.webp" srcset="img/sandia-900.webp 900w, img/sandia-1800.webp 1800w" sizes="(max-width: 800px) 150vw, 80vw" width="1800" height="1200" alt="Dos tajadas de sandía roja sobre fondo turquesa" loading="lazy" decoding="async"></figure>
+<div>
+<h2 id="t-productores">¿Tienes buena fruta? Conversemos</h2>
+<p>Además de lo que cosechamos, trabajamos con otros productores. Cuéntanos qué tienes, dónde está tu campo y cuándo sale.</p>
+<a class="boton" href="https://wa.me/56998652284?text=Hola%2C%20soy%20productor%20y%20quiero%20venderles%20mi%20fruta.%20Tengo%3A%20">Ofrecer mi cosecha</a>
+</div>
+</section>
+
+<section id="contacto" class="contacto" aria-labelledby="t-contacto">
+<h2 id="t-contacto" class="titulo">Escríbenos</h2>
+<ul class="datos">
+<li><a href="mailto:contacto@homegardens.cl">contacto@<wbr>homegardens.cl</a></li>
+<li><a href="tel:+56998652284">+56 9 9865 2284</a></li>
+<li><a href="https://www.instagram.com/homegardenscl/" rel="noopener noreferrer">Instagram @homegardenscl</a></li>
+</ul>
+<div class="publicos">
+<div><h3>Para compradores</h3><div class="botones"><a class="boton" href="https://wa.me/56998652284?text=Hola%2C%20compro%20para%20una%20cadena.%20%C2%BFMe%20mandan%20la%20fruta%20disponible%20para%20la%20pr%C3%B3xima%20semana%3F">WhatsApp de compras</a><a class="boton blanco" href="mailto:contacto@homegardens.cl?subject=Oferta%20de%20la%20semana&amp;body=Hola%3A%0D%0AQuiero%20recibir%20la%20fruta%20disponible%20para%20la%20pr%C3%B3xima%20semana.%0D%0AEmpresa%3A%20%0D%0AFruta%20que%20me%20interesa%3A%20%0D%0AFecha%20de%20entrega%3A%20%0D%0AMi%20nombre%20y%20tel%C3%A9fono%3A%20">Correo de compras</a></div></div>
+<div><h3>Para productores</h3><div class="botones"><a class="boton" href="https://wa.me/56998652284?text=Hola%2C%20soy%20productor%20y%20quiero%20venderles%20mi%20fruta.%20Tengo%3A%20">WhatsApp de productores</a><a class="boton blanco" href="mailto:contacto@homegardens.cl?subject=Tengo%20fruta%20para%20ofrecer&amp;body=Hola%3A%0D%0AQuiero%20venderles%20mi%20fruta.%0D%0AQu%C3%A9%20produzco%3A%20%0D%0AD%C3%B3nde%20est%C3%A1%20mi%20campo%3A%20%0D%0ADesde%20cu%C3%A1ndo%20cosecho%3A%20%0D%0AMi%20nombre%20y%20tel%C3%A9fono%3A%20">Correo de productores</a></div></div>
+</div>
+<p class="privacidad">Usaremos tus datos solo para responder tu consulta. WhatsApp aplica sus propias políticas.</p>
+</section>
+</main>
+<footer>
+<img src="img/logo-hg-verde.svg" width="3395" height="2255" alt="" loading="lazy">
+<p>Home Gardens, Til Til, Región Metropolitana.</p>
+<p><a href="mailto:contacto@homegardens.cl">contacto@homegardens.cl</a>, <a href="tel:+56998652284">+56 9 9865 2284</a>, <a href="https://www.instagram.com/homegardenscl/" rel="noopener noreferrer">@homegardenscl</a></p>
+<p>© 2026 Home Gardens</p>
+<p class="maqueta">Maqueta interna. Fotos referenciales y logos sujetos a confirmación y autorización.</p>
+</footer>
+<script>
+document.documentElement.classList.add('js');
+(function(){
+var b=document.querySelector('.abre'),n=document.getElementById('nav');
+function pon(a){b.setAttribute('aria-expanded',a);b.textContent=a?'Cerrar':'Menú';n.classList.toggle('abierto',a)}
+b.addEventListener('click',function(){pon(b.getAttribute('aria-expanded')!=='true')});
+n.addEventListener('click',function(e){if(e.target.closest('a'))pon(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('abierto')){pon(false);b.focus()}});
+matchMedia('(min-width:901px)').addEventListener('change',function(){pon(false)});
+})();
+</script>
+</body>
+</html>
